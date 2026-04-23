@@ -1,0 +1,51 @@
+{
+  "users": {
+    "soham": {
+      "password": "f678091cde37feb095000e866bc6c3e7da5a438faa74e7fdf8ad4e22dba00900",
+      "full_name": "soham walture",
+      "account_id": "262e225b-2bf9-46f1-9bf1-50b9c3d3fc87",
+      "account_type": "Savings",
+      "balance": 0.0,
+      "transactions": []
+    },
+    "soham12": {
+      "password": "f678091cde37feb095000e866bc6c3e7da5a438faa74e7fdf8ad4e22dba00900",
+      "full_name": "soham walture",
+      "account_id": "49d6a147-f7ea-43e9-a50a-da08d8cae388",
+      "account_type": "Savings",
+      "balance": 10000.0,
+      "transactions": [
+        {
+          "id": "66231461",
+          "type": "deposit",
+          "amount": 10000.0,
+          "description": "Cash Deposit",
+          "timestamp": "2026-03-17T23:48:25.320671"
+        }
+      ]
+    },
+    "Rohan9": {
+      "password": "ffed11170e702c1b2b1d16a114f645260dfbdaaec9ea77ee63f8a84e403a64f3",
+      "full_name": "Rohan Walture",
+      "account_id": "614a4a66-74ac-485b-8ddb-a96605ec8b74",
+      "account_type": "Fixed Deposit",
+      "balance": 9300.0,
+      "transactions": [
+        {
+          "id": "d7eddfbd",
+          "type": "deposit",
+          "amount": 9500.0,
+          "description": "gift",
+          "timestamp": "2026-03-18T13:57:31.849183"
+        },
+        {
+          "id": "e122bc69",
+          "type": "withdrawal",
+          "amount": 200.0,
+          "description": "Cash Withdrawal",
+          "timestamp": "2026-03-18T14:02:20.798776"
+        }
+      ]
+    }
+  }
+}
